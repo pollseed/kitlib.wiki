@@ -15,6 +15,7 @@ v: version
 1: major
 2: minor
 3: bugfix
+```
 
 ## After Major Release Example
 
