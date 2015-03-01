@@ -9,12 +9,12 @@
 ## Before Major Release Example
 
 ```
-ex.) v0.1.2.3
+ex.) v0.1.2
 
 v: version
-1: major
-2: minor
-3: bugfix
+0: major
+1: minor
+2: bugfix
 ```
 
 ## After Major Release Example
